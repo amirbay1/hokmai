@@ -9,15 +9,15 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
     <!-- لینک به فایل مانیفست -->
-    <link rel="manifest" href="/hokm/manifest.json">
-    <link rel="shortcut icon" href="/hokm/favicon.ico" type="image/x-icon">
+    <link rel="manifest" href="/hokmai/manifest.json">
+    <link rel="shortcut icon" href="/hokmai/favicon.ico" type="image/x-icon">
 
     <!-- تنظیم رنگ نوار آدرس مرورگر موبایل (طبق مانیفست شما) -->
     <meta name="theme-color" content="#0a0f0d" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#f4f0e6" media="(prefers-color-scheme: light)">
 
     <!-- آیکون برای گوشی‌های آیفون (iOS فایل مانیفست را کامل نمی‌خواند) -->
-    <link rel="apple-touch-icon" href="/hokm/icon-192.png">
+    <link rel="apple-touch-icon" href="/hokmai/icon-192.png">
 
     <style>
         :root {
@@ -1899,7 +1899,7 @@
         if ('serviceWorker' in navigator) {
     window.addEventListener('load', function() {
         // دقت کنید که آدرس sw.js باید دقیق باشد
-        navigator.serviceWorker.register('/hokm/sw.js')
+        navigator.serviceWorker.register('/hokmai/sw.js')
             .then(function(registration) {
                 console.log('ServiceWorker registered with scope: ', registration.scope);
             }, function(err) {
