@@ -1,10 +1,10 @@
 const CACHE_NAME = 'hokm-v1';
 const urlsToCache = [
-  '/hokm',
-  '/hokm/index.html',
-  '/hokm/manifest.json',
-  '/hokm/icon-192.png',
-  '/hokm/icon-512.png'
+  '/hokmai',
+  '/hokmai/index.html',
+  '/hokmai/manifest.json',
+  '/hokmai/icon-192.png',
+  '/hokmai/icon-512.png'
 ];
 
 self.addEventListener('install', event => {
